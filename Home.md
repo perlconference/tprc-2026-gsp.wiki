@@ -2,8 +2,8 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 [lightning talk submissions](https://www.papercall.io/cfps/6076/submissions/new)
 
-* [TPRC 2025 Home Page](https://tprc.us/tprc-2025-gsp/)
-* [Schedule](https://tprc.us/tprc-2025-gsp/schedule-2/)
+* [TPRC 2026 Home Page](https://tprc.us/)
+* [Schedule](https://tprc.us/tprc-2026-gsp/schedule-2/)
 * [About Lightning Talks](https://tprc.us/lightning)
 * [[Conference FAQ]]
 * [[Links To Slides|Links-To-Slides]]
@@ -24,6 +24,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * [2024 Wiki](/perlconference/tprc-2024-las/wiki)
 
+* [2024 Wiki](/perlconference/tprc-2025-gsp/wiki)
 
 ## BOFs
 
