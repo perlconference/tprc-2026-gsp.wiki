@@ -24,7 +24,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * [2024 Wiki](/perlconference/tprc-2024-las/wiki)
 
-* [2024 Wiki](/perlconference/tprc-2025-gsp/wiki)
+* [2025 Wiki](/perlconference/tprc-2025-gsp/wiki)
 
 ## BOFs
 
