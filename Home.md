@@ -1,12 +1,13 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-[lightning talk submissions](https://www.papercall.io/cfps/6076/submissions/new)
+* [[Links To Slides|Links-To-Slides]] *UPDATED!*
+
+***
 
 * [TPRC 2026 Home Page](https://tprc.us/)
 * [Schedule](https://tprc.us/tprc-2026-gsp/schedule-2/)
 * [About Lightning Talks](https://tprc.us/lightning)
 * [[Conference FAQ]]
-* [[Links To Slides|Links-To-Slides]]
 * [Hallway++](https://shadowcat.co.uk/blog/matt-s-trout/hwppna-2013/)
 * [[Hackathons|Hackathons]]
 * [[Local Restaurants|Local-Restaurants]]
